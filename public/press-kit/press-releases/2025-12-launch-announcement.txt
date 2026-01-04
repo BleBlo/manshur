@@ -1,0 +1,106 @@
+================================================================================
+                           FOR IMMEDIATE RELEASE
+================================================================================
+
+
+    MANSHUR ANNOUNCES FIRST PREDICTION MARKET PLATFORM FOR MENA REGION
+
+    UAE-founded startup brings collective intelligence technology to the
+    Middle East following historic gaming legalization
+
+
+--------------------------------------------------------------------------------
+
+Abu Dhabi, UAE — December 2025 — Manshur, a 6265Lab company, today announced
+the development of the first prediction market platform designed specifically
+for the Middle East and North Africa (MENA) region.
+
+Founded by UAE National Saif Khalfan Almazrouei, Manshur enables users to
+trade on the outcomes of real-world events across economics, politics, sports,
+technology, and more. Unlike traditional betting, prediction markets aggregate
+collective intelligence to produce accurate probability forecasts — a
+technology that has been restricted to US and European markets until now.
+
+"Prediction markets represent the next frontier of information discovery,"
+said Almazrouei. "With the UAE's recent legalization of commercial gaming
+and the establishment of the General Commercial Gaming Regulatory Authority,
+we have a unique opportunity to bring this powerful technology to the region
+for the first time."
+
+The timing aligns with a historic moment for the UAE. In September 2023, the
+country established the GCGRA to regulate commercial gaming. In November 2025,
+the first internet gaming operator license was issued, opening the door for
+innovative gaming and prediction platforms.
+
+Manshur's platform features over 100 prediction markets across seven
+categories, a proprietary "Reasoning Capture" system that records not just
+what users predict but why they make their predictions, and a multi-agent AI
+trading engine with 62 alpha features currently operational on US markets.
+
+
+KEY HIGHLIGHTS
+--------------------------------------------------------------------------------
+
+• 100+ prediction markets across 7 categories (economics, politics, sports,
+  technology, crypto, entertainment, world events)
+
+• Unique "Reasoning Capture" feature that records prediction rationale,
+  creating valuable datasets of forecasting intelligence
+
+• Multi-agent AI trading engine with Scanner, Believer, and Skeptic
+  architecture — currently operational on Kalshi (US)
+
+• 18 fully-designed pages with production-ready trading interface
+
+• Designed for UAE GCGRA compliance from day one
+
+• 3 provisional patents filed for AI-powered prediction market technology
+
+
+ABOUT THE FOUNDER
+--------------------------------------------------------------------------------
+
+Saif Khalfan Almazrouei is a UAE National and triple-major student at the
+University of Wisconsin-Madison (Computer Science, Data Science, Information
+Science), graduating December 2026. During his internship at the Abu Dhabi
+Investment Authority, he developed AI-powered research tools including the
+PRISM system that achieved 96% reduction in data processing time.
+
+
+ABOUT MANSHUR
+--------------------------------------------------------------------------------
+
+Manshur (منشور) is a prediction market platform that enables users to trade
+on real-world event outcomes. Through market mechanisms, Manshur aggregates
+collective intelligence to produce accurate probability forecasts. The
+platform is designed specifically for the MENA region and is built for
+compliance with UAE GCGRA regulations. Manshur is a 6265Lab product.
+
+
+ABOUT 6265LAB
+--------------------------------------------------------------------------------
+
+6265Lab is a technology company focused on building next-generation financial
+and information platforms. The company specializes in AI-powered systems for
+prediction and analysis.
+
+
+MEDIA CONTACT
+--------------------------------------------------------------------------------
+
+Saif Khalfan Almazrouei
+Founder & CEO, Manshur
+
+Email:      saif6265@outlook.com
+Phone UAE:  +971 50 199 9047
+Phone US:   +1 312 366 6300
+
+
+================================================================================
+
+NOTE: Manshur is currently in development and not yet licensed to operate.
+The platform is pursuing partnerships with licensed UAE gaming operators.
+
+© 2025 6265Lab. All rights reserved.
+
+###

@@ -1,0 +1,127 @@
+<svg viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="#000000"/>
+
+  <!-- Header Bar -->
+  <rect y="0" width="1920" height="64" fill="#111111"/>
+
+  <!-- Logo in header -->
+  <path d="M40 52L52 24L64 52H40Z" fill="#FFFFFF"/>
+  <rect x="62" y="28" width="10" height="3" fill="#EF4444"/>
+  <rect x="63" y="32" width="9" height="3" fill="#F97316"/>
+  <rect x="64" y="36" width="8" height="3" fill="#EAB308"/>
+  <rect x="63" y="40" width="9" height="3" fill="#22C55E"/>
+  <rect x="62" y="44" width="10" height="3" fill="#3B82F6"/>
+
+  <!-- MANSHUR text -->
+  <text x="80" y="40" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="2">MANSHUR</text>
+
+  <!-- Page Title -->
+  <text x="200" y="130" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">Portfolio</text>
+  <text x="200" y="160" font-family="Inter, sans-serif" font-size="16" fill="#A1A1AA">Track your positions and performance</text>
+
+  <!-- Portfolio Stats Cards -->
+  <rect x="200" y="200" width="280" height="120" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="230" y="240" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Portfolio Value</text>
+  <text x="230" y="280" font-family="JetBrains Mono, monospace" font-size="32" font-weight="700" fill="#FFFFFF">$12,847</text>
+  <text x="230" y="305" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">+$2,847 (+28.4%)</text>
+
+  <rect x="510" y="200" width="280" height="120" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="540" y="240" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Open Positions</text>
+  <text x="540" y="280" font-family="JetBrains Mono, monospace" font-size="32" font-weight="700" fill="#FFFFFF">8</text>
+  <text x="540" y="305" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Across 5 categories</text>
+
+  <rect x="820" y="200" width="280" height="120" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="850" y="240" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Accuracy Rate</text>
+  <text x="850" y="280" font-family="JetBrains Mono, monospace" font-size="32" font-weight="700" fill="#10B981">68%</text>
+  <text x="850" y="305" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">42 of 62 resolved</text>
+
+  <rect x="1130" y="200" width="280" height="120" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="1160" y="240" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Available Balance</text>
+  <text x="1160" y="280" font-family="JetBrains Mono, monospace" font-size="32" font-weight="700" fill="#FFFFFF">$4,250</text>
+  <text x="1160" y="305" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Ready to trade</text>
+
+  <!-- Positions Section -->
+  <text x="200" y="380" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Open Positions</text>
+
+  <!-- Position Header -->
+  <rect x="200" y="410" width="1210" height="50" rx="8" fill="#111111" stroke="#262626"/>
+  <text x="230" y="442" font-family="Inter, sans-serif" font-size="13" fill="#71717A">Market</text>
+  <text x="620" y="442" font-family="Inter, sans-serif" font-size="13" fill="#71717A">Position</text>
+  <text x="750" y="442" font-family="Inter, sans-serif" font-size="13" fill="#71717A">Shares</text>
+  <text x="880" y="442" font-family="Inter, sans-serif" font-size="13" fill="#71717A">Avg Price</text>
+  <text x="1010" y="442" font-family="Inter, sans-serif" font-size="13" fill="#71717A">Current</text>
+  <text x="1140" y="442" font-family="Inter, sans-serif" font-size="13" fill="#71717A">P/L</text>
+  <text x="1280" y="442" font-family="Inter, sans-serif" font-size="13" fill="#71717A">Value</text>
+
+  <!-- Position 1 -->
+  <rect x="200" y="470" width="1210" height="70" rx="0" fill="#0A0A0A"/>
+  <text x="230" y="510" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">Will UAE GDP growth exceed 5% in 2026?</text>
+  <rect x="620" y="495" width="50" height="24" rx="4" fill="#10B981"/>
+  <text x="633" y="512" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">YES</text>
+  <text x="770" y="510" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">200</text>
+  <text x="890" y="510" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">45¢</text>
+  <text x="1020" y="510" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">58¢</text>
+  <text x="1150" y="510" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">+$26.00</text>
+  <text x="1290" y="510" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">$116.00</text>
+
+  <!-- Position 2 -->
+  <rect x="200" y="540" width="1210" height="70" rx="0" fill="#111111"/>
+  <text x="230" y="580" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">Will Bitcoin exceed $150K by end of 2025?</text>
+  <rect x="620" y="565" width="50" height="24" rx="4" fill="#F43F5E"/>
+  <text x="637" y="582" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">NO</text>
+  <text x="770" y="580" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">150</text>
+  <text x="890" y="580" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">65¢</text>
+  <text x="1020" y="580" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">72¢</text>
+  <text x="1150" y="580" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">+$10.50</text>
+  <text x="1290" y="580" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">$108.00</text>
+
+  <!-- Position 3 -->
+  <rect x="200" y="610" width="1210" height="70" rx="0" fill="#0A0A0A"/>
+  <text x="230" y="650" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">Will the Fed cut rates in January 2026?</text>
+  <rect x="620" y="635" width="50" height="24" rx="4" fill="#10B981"/>
+  <text x="633" y="652" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">YES</text>
+  <text x="770" y="650" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">500</text>
+  <text x="890" y="650" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">18¢</text>
+  <text x="1020" y="650" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">22¢</text>
+  <text x="1150" y="650" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">+$20.00</text>
+  <text x="1290" y="650" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">$110.00</text>
+
+  <!-- Position 4 -->
+  <rect x="200" y="680" width="1210" height="70" rx="0" fill="#111111"/>
+  <text x="230" y="720" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">Ukraine ceasefire in 2026?</text>
+  <rect x="620" y="705" width="50" height="24" rx="4" fill="#10B981"/>
+  <text x="633" y="722" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">YES</text>
+  <text x="770" y="720" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">300</text>
+  <text x="890" y="720" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">42¢</text>
+  <text x="1020" y="720" font-family="JetBrains Mono, monospace" font-size="14" fill="#F43F5E">35¢</text>
+  <text x="1150" y="720" font-family="JetBrains Mono, monospace" font-size="14" fill="#F43F5E">-$21.00</text>
+  <text x="1290" y="720" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">$105.00</text>
+
+  <!-- Position 5 -->
+  <rect x="200" y="750" width="1210" height="70" rx="0" fill="#0A0A0A"/>
+  <text x="230" y="790" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">S&amp;P 500 closes above 6200 in 2025?</text>
+  <rect x="620" y="775" width="50" height="24" rx="4" fill="#10B981"/>
+  <text x="633" y="792" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">YES</text>
+  <text x="770" y="790" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">250</text>
+  <text x="890" y="790" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">68¢</text>
+  <text x="1020" y="790" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">72¢</text>
+  <text x="1150" y="790" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">+$10.00</text>
+  <text x="1290" y="790" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">$180.00</text>
+
+  <!-- Activity Section -->
+  <text x="200" y="890" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Recent Activity</text>
+  <rect x="200" y="910" width="1210" height="100" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="230" y="950" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">Bought 100 YES @ 58¢</text>
+  <text x="230" y="975" font-family="Inter, sans-serif" font-size="12" fill="#A1A1AA">UAE GDP growth exceed 5% in 2026</text>
+  <text x="700" y="960" font-family="Inter, sans-serif" font-size="12" fill="#71717A">2 hours ago</text>
+
+  <line x1="800" y1="930" x2="800" y2="990" stroke="#262626"/>
+
+  <text x="830" y="950" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">Sold 50 NO @ 72¢</text>
+  <text x="830" y="975" font-family="Inter, sans-serif" font-size="12" fill="#A1A1AA">Bitcoin above $150K</text>
+  <text x="1100" y="960" font-family="Inter, sans-serif" font-size="12" fill="#71717A">5 hours ago</text>
+
+  <!-- Screenshot label -->
+  <text x="960" y="1050" font-family="Inter, sans-serif" font-size="14" fill="#71717A" text-anchor="middle">MANSHUR Portfolio — Screenshot Placeholder</text>
+</svg>

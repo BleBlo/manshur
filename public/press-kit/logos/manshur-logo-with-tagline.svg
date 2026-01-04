@@ -1,0 +1,22 @@
+<svg viewBox="0 0 220 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Manshur Full Logo with Tagline - Light Version (for dark backgrounds) -->
+
+  <!-- White triangle prism -->
+  <path d="M5 45L22 10L39 45H5Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+
+  <!-- Inner triangle for depth -->
+  <path d="M11 40L22 18L33 40H11Z" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+
+  <!-- Rainbow bars emerging from prism - Atari style -->
+  <rect x="36" y="15" width="15" height="4.5" fill="#EF4444" rx="0.5"/>
+  <rect x="38" y="20.5" width="13" height="4.5" fill="#F97316" rx="0.5"/>
+  <rect x="39" y="26" width="12" height="4.5" fill="#EAB308" rx="0.5"/>
+  <rect x="38" y="31.5" width="13" height="4.5" fill="#22C55E" rx="0.5"/>
+  <rect x="36" y="37" width="15" height="4.5" fill="#3B82F6" rx="0.5"/>
+
+  <!-- MANSHUR text -->
+  <text x="58" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" letter-spacing="2.5">MANSHUR</text>
+
+  <!-- Tagline -->
+  <text x="58" y="46" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="9" font-weight="400" fill="#A1A1AA" letter-spacing="0.5">See the future clearly</text>
+</svg>

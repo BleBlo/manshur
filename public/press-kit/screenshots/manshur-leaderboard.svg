@@ -1,0 +1,113 @@
+<svg viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="#000000"/>
+
+  <!-- Header Bar -->
+  <rect y="0" width="1920" height="64" fill="#111111"/>
+
+  <!-- Logo in header -->
+  <path d="M40 52L52 24L64 52H40Z" fill="#FFFFFF"/>
+  <rect x="62" y="28" width="10" height="3" fill="#EF4444"/>
+  <rect x="63" y="32" width="9" height="3" fill="#F97316"/>
+  <rect x="64" y="36" width="8" height="3" fill="#EAB308"/>
+  <rect x="63" y="40" width="9" height="3" fill="#22C55E"/>
+  <rect x="62" y="44" width="10" height="3" fill="#3B82F6"/>
+
+  <!-- MANSHUR text -->
+  <text x="80" y="40" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="2">MANSHUR</text>
+
+  <!-- Page Title -->
+  <text x="200" y="140" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">Leaderboard</text>
+  <text x="200" y="170" font-family="Inter, sans-serif" font-size="16" fill="#A1A1AA">Top forecasters ranked by accuracy and profit</text>
+
+  <!-- Time Period Tabs -->
+  <rect x="200" y="200" width="100" height="36" rx="6" fill="#FFFFFF"/>
+  <text x="225" y="224" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#000000">All Time</text>
+
+  <rect x="310" y="200" width="100" height="36" rx="6" fill="transparent" stroke="#3F3F46"/>
+  <text x="335" y="224" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">This Month</text>
+
+  <rect x="420" y="200" width="100" height="36" rx="6" fill="transparent" stroke="#3F3F46"/>
+  <text x="445" y="224" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">This Week</text>
+
+  <!-- Top 3 Podium -->
+  <!-- 2nd Place -->
+  <rect x="300" y="300" width="250" height="200" rx="16" fill="#111111" stroke="#C0C0C0" stroke-width="2"/>
+  <text x="425" y="345" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#C0C0C0" text-anchor="middle">2</text>
+  <circle cx="425" cy="400" r="35" fill="#1A1A1A" stroke="#C0C0C0"/>
+  <text x="425" y="410" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">SA</text>
+  <text x="425" y="455" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">SarahAnalytics</text>
+  <text x="425" y="480" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981" text-anchor="middle">+$42,180</text>
+
+  <!-- 1st Place -->
+  <rect x="580" y="260" width="280" height="240" rx="16" fill="#111111" stroke="#FFD700" stroke-width="3"/>
+  <text x="720" y="310" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#FFD700" text-anchor="middle">1</text>
+  <circle cx="720" cy="375" r="40" fill="#1A1A1A" stroke="#FFD700" stroke-width="2"/>
+  <text x="720" y="387" font-family="Inter, sans-serif" font-size="28" font-weight="700" fill="#FFFFFF" text-anchor="middle">MK</text>
+  <text x="720" y="440" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#FFFFFF" text-anchor="middle">MarketKing_UAE</text>
+  <text x="720" y="470" font-family="JetBrains Mono, monospace" font-size="16" fill="#10B981" text-anchor="middle">+$89,420</text>
+
+  <!-- 3rd Place -->
+  <rect x="890" y="300" width="250" height="200" rx="16" fill="#111111" stroke="#CD7F32" stroke-width="2"/>
+  <text x="1015" y="345" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#CD7F32" text-anchor="middle">3</text>
+  <circle cx="1015" cy="400" r="35" fill="#1A1A1A" stroke="#CD7F32"/>
+  <text x="1015" y="410" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="middle">DF</text>
+  <text x="1015" y="455" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="middle">DataFirst</text>
+  <text x="1015" y="480" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981" text-anchor="middle">+$38,950</text>
+
+  <!-- Leaderboard Table -->
+  <rect x="200" y="540" width="1000" height="60" rx="8" fill="#111111" stroke="#262626"/>
+  <text x="250" y="578" font-family="Inter, sans-serif" font-size="14" fill="#71717A">Rank</text>
+  <text x="350" y="578" font-family="Inter, sans-serif" font-size="14" fill="#71717A">Trader</text>
+  <text x="600" y="578" font-family="Inter, sans-serif" font-size="14" fill="#71717A">Accuracy</text>
+  <text x="750" y="578" font-family="Inter, sans-serif" font-size="14" fill="#71717A">Total Trades</text>
+  <text x="920" y="578" font-family="Inter, sans-serif" font-size="14" fill="#71717A">Profit/Loss</text>
+  <text x="1100" y="578" font-family="Inter, sans-serif" font-size="14" fill="#71717A">Level</text>
+
+  <!-- Row 4 -->
+  <rect x="200" y="610" width="1000" height="60" rx="0" fill="#0A0A0A"/>
+  <text x="260" y="648" font-family="JetBrains Mono, monospace" font-size="14" fill="#A1A1AA">4</text>
+  <circle cx="330" cy="640" r="18" fill="#1A1A1A"/>
+  <text x="330" y="646" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">CP</text>
+  <text x="365" y="648" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">CryptoProphet</text>
+  <text x="620" y="648" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">71.2%</text>
+  <text x="780" y="648" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">847</text>
+  <text x="940" y="648" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">+$32,100</text>
+  <text x="1120" y="648" font-family="Inter, sans-serif" font-size="14" fill="#A855F7">Expert</text>
+
+  <!-- Row 5 -->
+  <rect x="200" y="670" width="1000" height="60" rx="0" fill="#111111"/>
+  <text x="260" y="708" font-family="JetBrains Mono, monospace" font-size="14" fill="#A1A1AA">5</text>
+  <circle cx="330" cy="700" r="18" fill="#1A1A1A"/>
+  <text x="330" y="706" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">AT</text>
+  <text x="365" y="708" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">AlphaTrades</text>
+  <text x="620" y="708" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">68.5%</text>
+  <text x="780" y="708" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">623</text>
+  <text x="940" y="708" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">+$28,450</text>
+  <text x="1120" y="708" font-family="Inter, sans-serif" font-size="14" fill="#3B82F6">Advanced</text>
+
+  <!-- Row 6 -->
+  <rect x="200" y="730" width="1000" height="60" rx="0" fill="#0A0A0A"/>
+  <text x="260" y="768" font-family="JetBrains Mono, monospace" font-size="14" fill="#A1A1AA">6</text>
+  <circle cx="330" cy="760" r="18" fill="#1A1A1A"/>
+  <text x="330" y="766" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">FM</text>
+  <text x="365" y="768" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">FutureMaster</text>
+  <text x="620" y="768" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">66.8%</text>
+  <text x="780" y="768" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">512</text>
+  <text x="940" y="768" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">+$24,320</text>
+  <text x="1120" y="768" font-family="Inter, sans-serif" font-size="14" fill="#3B82F6">Advanced</text>
+
+  <!-- Row 7 -->
+  <rect x="200" y="790" width="1000" height="60" rx="0" fill="#111111"/>
+  <text x="260" y="828" font-family="JetBrains Mono, monospace" font-size="14" fill="#A1A1AA">7</text>
+  <circle cx="330" cy="820" r="18" fill="#1A1A1A"/>
+  <text x="330" y="826" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">QR</text>
+  <text x="365" y="828" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">QuantReasoner</text>
+  <text x="620" y="828" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">65.1%</text>
+  <text x="780" y="828" font-family="JetBrains Mono, monospace" font-size="14" fill="#FFFFFF">489</text>
+  <text x="940" y="828" font-family="JetBrains Mono, monospace" font-size="14" fill="#10B981">+$21,780</text>
+  <text x="1120" y="828" font-family="Inter, sans-serif" font-size="14" fill="#22C55E">Intermediate</text>
+
+  <!-- Screenshot label -->
+  <text x="960" y="1050" font-family="Inter, sans-serif" font-size="14" fill="#71717A" text-anchor="middle">MANSHUR Leaderboard — Screenshot Placeholder</text>
+</svg>

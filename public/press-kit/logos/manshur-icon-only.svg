@@ -1,0 +1,16 @@
+<svg viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Manshur Icon Only - Prism with rainbow dispersion -->
+
+  <!-- White triangle prism -->
+  <path d="M5 45L20 10L35 45H5Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+
+  <!-- Inner triangle for depth -->
+  <path d="M10 40L20 18L30 40H10Z" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+
+  <!-- Rainbow bars emerging from prism - Atari style -->
+  <rect x="32" y="15" width="15" height="5" fill="#EF4444" rx="0.5"/>
+  <rect x="34" y="21" width="13" height="5" fill="#F97316" rx="0.5"/>
+  <rect x="35" y="27" width="12" height="5" fill="#EAB308" rx="0.5"/>
+  <rect x="34" y="33" width="13" height="5" fill="#22C55E" rx="0.5"/>
+  <rect x="32" y="39" width="15" height="5" fill="#3B82F6" rx="0.5"/>
+</svg>

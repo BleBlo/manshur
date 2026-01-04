@@ -1,0 +1,140 @@
+================================================================================
+                         MANSHUR FACT SHEET
+================================================================================
+
+
+COMPANY OVERVIEW
+--------------------------------------------------------------------------------
+
+Name:           Manshur (منشور)
+Type:           Prediction Market Platform
+Founded:        2025
+Headquarters:   Abu Dhabi, UAE (planned)
+Parent Company: 6265Lab
+Website:        Coming soon
+
+
+LEADERSHIP
+--------------------------------------------------------------------------------
+
+FOUNDER & CEO: Saif Khalfan Almazrouei
+  • UAE National
+  • Former ADIA Intern — Built PRISM AI research system
+  • University of Wisconsin-Madison: Computer Science, Data Science,
+    Information Science (Expected graduation: December 2026)
+  • 3 Provisional Patents Filed
+
+STRATEGIC ADVISOR: Abdulla Mohamed Albakr
+  • Economics & Real Estate, University of Wisconsin-Madison
+  • UAE Government Scholar
+  • Expected graduation: WSB 28
+
+
+THE PRODUCT
+--------------------------------------------------------------------------------
+
+Manshur is a prediction market platform where users trade contracts based on
+real-world event outcomes. Prices reflect collective probability estimates,
+creating accurate forecasts through market mechanisms.
+
+Example: If a contract for "Will UAE GDP exceed 5% in 2026?" trades at 58¢,
+the market believes there's a 58% probability of this happening. Correct
+predictions pay $1.00 per contract.
+
+
+KEY FEATURES
+--------------------------------------------------------------------------------
+
+Platform Capabilities:
+  • 100+ prediction markets across 7 categories
+  • Real-time trading with instant settlement
+  • Unique "Reasoning Capture" system — captures WHY users predict, not just WHAT
+  • Gamification: XP, leaderboards, accuracy-based reputation
+  • Multi-agent AI trading engine (operational on Kalshi)
+
+Market Categories:
+  • Economics & Finance
+  • Politics & Elections
+  • Sports
+  • Technology
+  • Crypto & Web3
+  • Entertainment
+  • World Events
+
+
+MARKET OPPORTUNITY
+--------------------------------------------------------------------------------
+
+  • UAE legalized commercial gaming (September 2023)
+  • General Commercial Gaming Regulatory Authority (GCGRA) established
+  • First internet gaming operator license issued (November 2025)
+  • Zero prediction market competitors in MENA region
+  • $5-8 billion projected UAE gaming market
+
+
+TECHNOLOGY
+--------------------------------------------------------------------------------
+
+Frontend Platform:
+  • 18 fully-designed pages, production-ready
+  • Next.js 16 with React 19
+  • Dark-mode-first design system
+  • Mobile-responsive interface
+
+Multi-Agent AI System:
+  • Scanner, Believer, Skeptic agent architecture
+  • 62 alpha features for market analysis
+  • Multi-source research integration
+  • Currently operational on US markets (Kalshi)
+  • Transferable to Manshur platform
+
+Intellectual Property:
+  • 3 provisional patents filed
+  • AI-powered trading systems
+  • Multi-agent decision architectures
+
+
+REGULATORY APPROACH
+--------------------------------------------------------------------------------
+
+  • Designed for UAE GCGRA compliance from day one
+  • Pursuing partnership with licensed gaming operators
+  • Committed to responsible gaming practices
+  • Full AML/KYC compliance planned
+  • Not yet licensed to operate
+
+
+KEY DIFFERENTIATORS
+--------------------------------------------------------------------------------
+
+1. FIRST MOVER: Only prediction market platform targeting MENA
+
+2. REASONING CAPTURE: Unique feature that captures WHY users make predictions,
+   creating valuable datasets of forecasting intelligence
+
+3. AI-POWERED: Multi-agent trading engine with proven technology
+
+4. LOCAL EXPERTISE: Founded by UAE National with deep regional knowledge
+
+5. REGULATORY READY: Built for compliance from the ground up
+
+
+CONTACT INFORMATION
+--------------------------------------------------------------------------------
+
+Saif Khalfan Almazrouei
+Founder & CEO
+
+Email:      saif6265@outlook.com
+Phone UAE:  +971 50 199 9047
+Phone US:   +1 312 366 6300
+
+
+================================================================================
+                              A 6265Lab product
+================================================================================
+
+LEGAL NOTICE: This document is for informational purposes only. Manshur is
+currently in development and not yet licensed to operate.
+
+© 2025 6265Lab. All rights reserved.

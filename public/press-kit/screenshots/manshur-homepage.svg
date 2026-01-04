@@ -1,0 +1,72 @@
+<svg viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="#000000"/>
+
+  <!-- Header Bar -->
+  <rect y="0" width="1920" height="64" fill="#111111"/>
+
+  <!-- Logo in header -->
+  <path d="M40 52L52 24L64 52H40Z" fill="#FFFFFF"/>
+  <rect x="62" y="28" width="10" height="3" fill="#EF4444"/>
+  <rect x="63" y="32" width="9" height="3" fill="#F97316"/>
+  <rect x="64" y="36" width="8" height="3" fill="#EAB308"/>
+  <rect x="63" y="40" width="9" height="3" fill="#22C55E"/>
+  <rect x="62" y="44" width="10" height="3" fill="#3B82F6"/>
+
+  <!-- MANSHUR text -->
+  <text x="80" y="40" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="2">MANSHUR</text>
+
+  <!-- Nav links -->
+  <text x="250" y="38" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Markets</text>
+  <text x="330" y="38" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Live</text>
+  <text x="390" y="38" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Leaderboard</text>
+  <text x="490" y="38" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">API</text>
+
+  <!-- Auth buttons -->
+  <rect x="1740" y="18" width="70" height="28" rx="6" fill="#FFFFFF"/>
+  <text x="1758" y="37" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#000000">Sign up</text>
+  <text x="1670" y="37" font-family="Inter, sans-serif" font-size="12" fill="#A1A1AA">Log in</text>
+
+  <!-- Hero Section -->
+  <text x="200" y="250" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">See the Future</text>
+  <text x="200" y="320" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF">Clearly</text>
+  <text x="200" y="380" font-family="Inter, sans-serif" font-size="20" fill="#A1A1AA">The first prediction market platform for MENA.</text>
+  <text x="200" y="410" font-family="Inter, sans-serif" font-size="20" fill="#A1A1AA">Trade on real-world events. Earn on your insights.</text>
+
+  <!-- CTA Buttons -->
+  <rect x="200" y="450" width="150" height="48" rx="8" fill="#FFFFFF"/>
+  <text x="225" y="480" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#000000">Start Trading</text>
+  <rect x="370" y="450" width="160" height="48" rx="8" fill="none" stroke="#3F3F46" stroke-width="1"/>
+  <text x="395" y="480" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF">Explore Markets</text>
+
+  <!-- Featured Markets -->
+  <text x="200" y="580" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Featured Markets</text>
+
+  <!-- Market Cards -->
+  <rect x="200" y="620" width="350" height="180" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="230" y="670" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Will UAE GDP growth exceed</text>
+  <text x="230" y="695" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">5% in 2026?</text>
+  <rect x="230" y="720" width="80" height="32" rx="6" fill="#10B981"/>
+  <text x="252" y="742" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">YES 58¢</text>
+  <rect x="320" y="720" width="80" height="32" rx="6" fill="#F43F5E"/>
+  <text x="345" y="742" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">NO 42¢</text>
+
+  <rect x="580" y="620" width="350" height="180" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="610" y="670" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Will the Fed cut rates</text>
+  <text x="610" y="695" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">in January 2026?</text>
+  <rect x="610" y="720" width="80" height="32" rx="6" fill="#10B981"/>
+  <text x="632" y="742" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">YES 22¢</text>
+  <rect x="700" y="720" width="80" height="32" rx="6" fill="#F43F5E"/>
+  <text x="725" y="742" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">NO 78¢</text>
+
+  <rect x="960" y="620" width="350" height="180" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="990" y="670" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Bitcoin above $150K</text>
+  <text x="990" y="695" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">by end of 2025?</text>
+  <rect x="990" y="720" width="80" height="32" rx="6" fill="#10B981"/>
+  <text x="1012" y="742" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">YES 28¢</text>
+  <rect x="1080" y="720" width="80" height="32" rx="6" fill="#F43F5E"/>
+  <text x="1105" y="742" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">NO 72¢</text>
+
+  <!-- Screenshot label -->
+  <text x="960" y="1050" font-family="Inter, sans-serif" font-size="14" fill="#71717A" text-anchor="middle">MANSHUR Homepage — Screenshot Placeholder</text>
+</svg>

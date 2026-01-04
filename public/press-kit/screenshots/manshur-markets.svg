@@ -1,0 +1,120 @@
+<svg viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1920" height="1080" fill="#000000"/>
+
+  <!-- Header Bar -->
+  <rect y="0" width="1920" height="64" fill="#111111"/>
+
+  <!-- Logo in header -->
+  <path d="M40 52L52 24L64 52H40Z" fill="#FFFFFF"/>
+  <rect x="62" y="28" width="10" height="3" fill="#EF4444"/>
+  <rect x="63" y="32" width="9" height="3" fill="#F97316"/>
+  <rect x="64" y="36" width="8" height="3" fill="#EAB308"/>
+  <rect x="63" y="40" width="9" height="3" fill="#22C55E"/>
+  <rect x="62" y="44" width="10" height="3" fill="#3B82F6"/>
+
+  <!-- MANSHUR text -->
+  <text x="80" y="40" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" letter-spacing="2">MANSHUR</text>
+
+  <!-- Page Title -->
+  <text x="200" y="140" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">All Markets</text>
+  <text x="200" y="170" font-family="Inter, sans-serif" font-size="16" fill="#A1A1AA">Browse 100+ prediction markets across 7 categories</text>
+
+  <!-- Category Tabs -->
+  <rect x="200" y="200" width="80" height="36" rx="6" fill="#FFFFFF"/>
+  <text x="225" y="224" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#000000">All</text>
+
+  <rect x="290" y="200" width="100" height="36" rx="6" fill="transparent" stroke="#3F3F46"/>
+  <text x="305" y="224" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Economics</text>
+
+  <rect x="400" y="200" width="80" height="36" rx="6" fill="transparent" stroke="#3F3F46"/>
+  <text x="418" y="224" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Politics</text>
+
+  <rect x="490" y="200" width="80" height="36" rx="6" fill="transparent" stroke="#3F3F46"/>
+  <text x="510" y="224" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Sports</text>
+
+  <rect x="580" y="200" width="100" height="36" rx="6" fill="transparent" stroke="#3F3F46"/>
+  <text x="600" y="224" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Technology</text>
+
+  <rect x="690" y="200" width="80" height="36" rx="6" fill="transparent" stroke="#3F3F46"/>
+  <text x="710" y="224" font-family="Inter, sans-serif" font-size="14" fill="#A1A1AA">Crypto</text>
+
+  <!-- Market Grid -->
+  <!-- Row 1 -->
+  <rect x="200" y="270" width="450" height="140" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="230" y="310" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Will UAE GDP growth exceed 5% in 2026?</text>
+  <rect x="230" y="340" width="60" height="24" rx="4" fill="#10B981"/>
+  <text x="245" y="357" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">58¢</text>
+  <rect x="300" y="340" width="60" height="24" rx="4" fill="#F43F5E"/>
+  <text x="315" y="357" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">42¢</text>
+  <text x="230" y="390" font-family="JetBrains Mono, monospace" font-size="12" fill="#A1A1AA">$8.7M volume</text>
+
+  <rect x="680" y="270" width="450" height="140" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="710" y="310" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Will the Fed cut rates in January 2026?</text>
+  <rect x="710" y="340" width="60" height="24" rx="4" fill="#10B981"/>
+  <text x="725" y="357" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">22¢</text>
+  <rect x="780" y="340" width="60" height="24" rx="4" fill="#F43F5E"/>
+  <text x="795" y="357" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">78¢</text>
+  <text x="710" y="390" font-family="JetBrains Mono, monospace" font-size="12" fill="#A1A1AA">$1.2M volume</text>
+
+  <rect x="1160" y="270" width="450" height="140" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="1190" y="310" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Bitcoin above $150K by end of 2025?</text>
+  <rect x="1190" y="340" width="60" height="24" rx="4" fill="#10B981"/>
+  <text x="1205" y="357" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">28¢</text>
+  <rect x="1260" y="340" width="60" height="24" rx="4" fill="#F43F5E"/>
+  <text x="1275" y="357" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">72¢</text>
+  <text x="1190" y="390" font-family="JetBrains Mono, monospace" font-size="12" fill="#A1A1AA">$5.4M volume</text>
+
+  <!-- Row 2 -->
+  <rect x="200" y="430" width="450" height="140" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="230" y="470" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Will S&P 500 close above 6200 in 2025?</text>
+  <rect x="230" y="500" width="60" height="24" rx="4" fill="#10B981"/>
+  <text x="245" y="517" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">72¢</text>
+  <rect x="300" y="500" width="60" height="24" rx="4" fill="#F43F5E"/>
+  <text x="315" y="517" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">28¢</text>
+  <text x="230" y="550" font-family="JetBrains Mono, monospace" font-size="12" fill="#A1A1AA">$3.1M volume</text>
+
+  <rect x="680" y="430" width="450" height="140" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="710" y="470" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Will Ukraine ceasefire happen in 2026?</text>
+  <rect x="710" y="500" width="60" height="24" rx="4" fill="#10B981"/>
+  <text x="725" y="517" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">35¢</text>
+  <rect x="780" y="500" width="60" height="24" rx="4" fill="#F43F5E"/>
+  <text x="795" y="517" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">65¢</text>
+  <text x="710" y="550" font-family="JetBrains Mono, monospace" font-size="12" fill="#A1A1AA">$18.7M volume</text>
+
+  <rect x="1160" y="430" width="450" height="140" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="1190" y="470" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Apple releases foldable iPhone in 2026?</text>
+  <rect x="1190" y="500" width="60" height="24" rx="4" fill="#10B981"/>
+  <text x="1205" y="517" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">15¢</text>
+  <rect x="1260" y="500" width="60" height="24" rx="4" fill="#F43F5E"/>
+  <text x="1275" y="517" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">85¢</text>
+  <text x="1190" y="550" font-family="JetBrains Mono, monospace" font-size="12" fill="#A1A1AA">$2.8M volume</text>
+
+  <!-- Row 3 -->
+  <rect x="200" y="590" width="450" height="140" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="230" y="630" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Man City wins Premier League 2025/26?</text>
+  <rect x="230" y="660" width="60" height="24" rx="4" fill="#10B981"/>
+  <text x="245" y="677" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">48¢</text>
+  <rect x="300" y="660" width="60" height="24" rx="4" fill="#F43F5E"/>
+  <text x="315" y="677" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">52¢</text>
+  <text x="230" y="710" font-family="JetBrains Mono, monospace" font-size="12" fill="#A1A1AA">$4.2M volume</text>
+
+  <rect x="680" y="590" width="450" height="140" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="710" y="630" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Ethereum above $10K by mid 2026?</text>
+  <rect x="710" y="660" width="60" height="24" rx="4" fill="#10B981"/>
+  <text x="725" y="677" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">32¢</text>
+  <rect x="780" y="660" width="60" height="24" rx="4" fill="#F43F5E"/>
+  <text x="795" y="677" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">68¢</text>
+  <text x="710" y="710" font-family="JetBrains Mono, monospace" font-size="12" fill="#A1A1AA">$6.1M volume</text>
+
+  <rect x="1160" y="590" width="450" height="140" rx="12" fill="#111111" stroke="#262626"/>
+  <text x="1190" y="630" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Oscar Best Picture goes to indie film?</text>
+  <rect x="1190" y="660" width="60" height="24" rx="4" fill="#10B981"/>
+  <text x="1205" y="677" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">42¢</text>
+  <rect x="1260" y="660" width="60" height="24" rx="4" fill="#F43F5E"/>
+  <text x="1275" y="677" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF">58¢</text>
+  <text x="1190" y="710" font-family="JetBrains Mono, monospace" font-size="12" fill="#A1A1AA">$1.5M volume</text>
+
+  <!-- Screenshot label -->
+  <text x="960" y="1050" font-family="Inter, sans-serif" font-size="14" fill="#71717A" text-anchor="middle">MANSHUR Markets Page — Screenshot Placeholder</text>
+</svg>

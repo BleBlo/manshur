@@ -1,0 +1,20 @@
+<svg viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Manshur Logo - Light Version (for dark backgrounds) -->
+  <!-- Prism with rainbow light dispersion + MANSHUR wordmark -->
+
+  <!-- White triangle prism -->
+  <path d="M5 40L20 10L35 40H5Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1"/>
+
+  <!-- Inner triangle for depth -->
+  <path d="M10 35L20 17L30 35H10Z" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="0.5"/>
+
+  <!-- Rainbow bars emerging from prism - Atari style -->
+  <rect x="32" y="14" width="14" height="4" fill="#EF4444" rx="0.5"/>
+  <rect x="34" y="19" width="12" height="4" fill="#F97316" rx="0.5"/>
+  <rect x="35" y="24" width="11" height="4" fill="#EAB308" rx="0.5"/>
+  <rect x="34" y="29" width="12" height="4" fill="#22C55E" rx="0.5"/>
+  <rect x="32" y="34" width="14" height="4" fill="#3B82F6" rx="0.5"/>
+
+  <!-- MANSHUR text -->
+  <text x="55" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" letter-spacing="2">MANSHUR</text>
+</svg>
